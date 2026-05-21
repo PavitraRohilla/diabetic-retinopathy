@@ -1,0 +1,21 @@
+# ── Deep Learning ──────────────────────────────────────
+tensorflow
+
+# ── Data & Numerics ────────────────────────────────────
+numpy
+pandas
+scikit-learn
+ 
+# ── Image Processing ───────────────────────────────────
+opencv-python
+Pillow
+ 
+# ── Visualization ──────────────────────────────────────
+matplotlib
+seaborn
+ 
+# ── LLM / NLP ──────────────────────────────────────────
+anthropic
+ 
+# ── Web Application ────────────────────────────────────
+steamlit
